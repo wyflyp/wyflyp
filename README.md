@@ -42,6 +42,8 @@
 | [ai-doc-qa](https://github.com/wyflyp/ai-doc-qa) | FastAPI · Vue3 · DeepSeek | AI 文档问答平台 |
 | [ecommerce-mall](https://github.com/wyflyp/ecommerce-mall) | Vue3 · FastAPI · MySQL | 前后端分离电商 MVP |
 
+**Java 并发倒排索引 + BM25 检索引擎** —— 分片并行建索引、倒排归并、小顶堆裁剪的 top-k 检索，含一致性校验与基准测试。（私有仓库，暂不开源）
+
 ---
 
 ## 🧭 我怎么做事
@@ -65,7 +67,8 @@
 ## 📫 联系我
 
 - GitHub：[@wyflyp](https://github.com/wyflyp)
-- 邮箱：见 GitHub 主页
+- 作品在线体验：[同频](https://tongpin-mevf20jzzf5.qoder.zone/) · [声音地图册](https://sound-atlas-mevf20jzzf5.qoder.zone/)
+- 欢迎来聊技术、聊作品、聊踩过的坑
 
 <!-- 
 仓库说明：
